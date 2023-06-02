@@ -1,1 +1,1 @@
-Welcome to the EclipseGitRepo wiki created by Ugur Sargin - www.ugursargin.com - ugx!
+# Welcome to the EclipseGitRepo wiki created by Ugur Sargin - www.ugursargin.com - ugx
